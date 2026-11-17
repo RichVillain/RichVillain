@@ -25,7 +25,7 @@ Some projects are private or in active development. Their descriptions distingui
 
 ### LoBO
 
-**Simple:** An AI-agent ecosystem for routing work, coordinating agents, and maintaining verifiable workflow memory.
+**Simple:** LoBO is the Level0 Bot — an AI-agent ecosystem for routing work, coordinating agents, and maintaining verifiable workflow memory.
 
 **Complex:** The core architecture includes a routing supervisor, agent integrations, an append-only LORE record, job coordination, checkpoints, and verification-oriented tests. Individual deployment and runtime claims are kept separate from repository architecture.
 
