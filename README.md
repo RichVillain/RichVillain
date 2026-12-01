@@ -1,45 +1,31 @@
 # Rich Villain
 
-**Full-Stack Developer | Systems Architecture | AI & Agent Infrastructure | Product Engineering**
+**Independent Systems & Product Engineer**  
+AI & Agentic Platforms · Developer Infrastructure · Runtime Engineering · Cloud & Edge Systems · Full-Stack SaaS
 
-I design and develop software across full-stack applications, systems architecture, AI-assisted workflows, and creative technology.
+I design and build multi-product software ecosystems with shared contracts, explicit authority, reusable capabilities, independent runtimes, controlled execution, evidence, and recovery.
 
-My work focuses on turning complex requirements into structured, testable systems—with clear component boundaries, observable behavior, documented decisions, and explicit verification gates.
+Work spans architecture design, implementation across repositories, runtime and SDK development, integration contracts, deployment, quality gates, security controls, audits, and ongoing remediation. Descriptions distinguish completed implementation, verified test evidence, merged or deployed production capability, and proposed or unfinished integration.
 
-## Areas of focus
+## Selected systems
 
-- **Full-stack product engineering** — application architecture, APIs, integrations, and responsive product experiences.
-- **Systems architecture & verification** — lifecycle design, fail-closed change gates, evidence, and auditability.
-- **AI and agent infrastructure** — routing, memory, tool integration, and coordinated workflows.
-- **Creative technology** — music and creator tools, audio workflows, and interactive experiences.
+### LoBO / VillainsCo
+Multi-surface agentic operations platform. Repository documents a routing supervisor, cloud API, local runtime, chat surfaces, crew dispatch, LORE checkpoints, watchdog operations, and production Vercel deployments. Remaining durability and dashboard deployment gaps are documented.
 
-## Selected work
-
-Some projects are private or in active development. Their descriptions distinguish documented architecture from deployment or production status.
+### RV Dock / SDK / ADK
+Runtime, developer platform, and agent capability ecosystem. RV ADK documents 464 skills, nine components, crew patterns, rulebooks, provenance records, and a smoke-test path. SDK provides shared contracts and consumption rules. RV Dock documents separate personal and business stacks, mobile control PWA, container and process execution, inference gateway, encrypted vault, backups, CRM, webhook inbox, and Level0 gate integration.
 
 ### Level0
+Deterministic execution and change-governance protocol. Documents an isolated Git worktree lifecycle, fail-closed gates, source-integrity checks, reports, and bounce records. Nine canonical stations. More than a conceptual framework.
 
-**Simple:** A structured approach to governing and verifying changes across software workflows.
-
-**Complex:** The Level0 project family includes a fail-closed Node.js change protocol and a persistent verifier. The protocol runs candidate changes in an isolated temporary worktree, executes configured gates, and records failures as open items. It does not merge, push, or deploy changes.
-
-### LoBO
-
-**Simple:** LoBO is the Level0 Bot — an AI-agent ecosystem for routing work, coordinating agents, and maintaining verifiable workflow memory.
-
-**Complex:** The core architecture includes a routing supervisor, agent integrations, an append-only LORE record, job coordination, checkpoints, and verification-oriented tests. Individual deployment and runtime claims are kept separate from repository architecture.
+### Galaxy Library
+Knowledge and skill retrieval infrastructure. November 28 documentation records 101 compiled entries and 9,898 data cards, with ingestion, indexing, provenance, and consumer synchronization mechanisms.
 
 ### NDRAP
+Creator platform with deterministic game engine and exchange architecture. Consolidated monorepo, deterministic engine, exchange subsystem, acoustic judging service, Solidity contracts, and CI architecture.
 
-**Simple:** A creator-focused music platform exploring song-card collection, competitive battles, and creator participation.
-
-**Complex:** The monorepo contains web application surfaces, a deterministic FastAPI engine, Supabase-backed state, exchange services, and Solidity contracts. Production readiness remains conditional on live infrastructure, security, deployment, device, load, backup, and restore verification.
-
-### Space Bike
-
-**Simple:** A mobile and edge transport companion for the LoBO ecosystem.
-
-**Complex:** The vehicle-only service is designed to carry sessions, sealed checkpoints, and completed jobs between an edge device and the home system. It does not make routing decisions or own the authoritative ledger. The repository documents that it is not yet deployed.
+### Additional work
+VaultGuard / PACE OS (governed ingestion, security controls, owner interface), Sovereign Builder (prompt-to-verified-application factory), Mastering Kernel (evidence-driven audio processing and quality governance), Kathy’s Property Desk (mobile-first property operations SaaS), Space Bike / Edge Kit (secure edge transport and offline operations), Level0Pad Research (local-first research and multimodal knowledge workspace).
 
 ## Engineering principles
 
@@ -48,9 +34,10 @@ Some projects are private or in active development. Their descriptions distingui
 - Prefer fail-closed gates for changes that cannot be verified.
 - Preserve provenance and record meaningful decisions.
 - Document known gaps instead of hiding them.
+- Shared contracts and explicit authority over ad-hoc integration.
 
-## Technologies represented in my project work
+## Technologies represented in project work
 
-TypeScript · JavaScript · Node.js · Python · FastAPI · APIs · Supabase · PostgreSQL · Solidity · Playwright and automated testing
+TypeScript · JavaScript · Node.js · Python · FastAPI · APIs · Supabase · PostgreSQL · Solidity · Playwright · automated testing · container execution · inference gateways · encrypted vaults
 
-*This profile describes areas of work and selected projects. It does not imply that every project is public, commercially available, or production-deployed.*
+*This profile describes designed and implemented systems. It does not imply that every component is currently production-deployed, publicly available, or free of documented remaining gaps. Evidence qualifications apply to all quantified figures.*
