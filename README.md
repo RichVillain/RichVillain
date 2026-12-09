@@ -10,18 +10,18 @@ Work spans architecture design, implementation across repositories, runtime and 
 ## Selected systems
 
 ### LoBO / VillainsCo
-Multi-surface agentic operations platform. Repository documents a routing supervisor, cloud API, local runtime, chat surfaces, crew dispatch, LORE checkpoints, watchdog operations, and production Vercel deployments. Remaining durability and dashboard deployment gaps are documented.
+Agent operations across a cloud hub, local runtime, and chat interfaces. LoBO coordinates routing and execution; VillainsCo provides user-facing surfaces. Release checks distinguish a merged change from a verified production capability.
 
 ### RV Dock / SDK / ADK
 Runtime, developer platform, and agent capability ecosystem. RV ADK documents 464 skills, nine components, crew patterns, rulebooks, provenance records, and a smoke-test path. SDK provides shared contracts and consumption rules. RV Dock documents separate personal and business stacks, mobile control PWA, container and process execution, inference gateway, encrypted vault, backups, CRM, webhook inbox, and Level0 gate integration.
 
 ### Level0
-Deterministic execution and change-governance protocol. Documents an isolated Git worktree lifecycle, fail-closed gates, source-integrity checks, reports, and bounce records. Nine canonical stations. More than a conceptual framework.
+Nine-station protocol for deterministic execution and change governance. It uses isolated Git worktrees, fail-closed gates, and evidence records to make changes reviewable.
 
 ### Galaxy Library
-Knowledge and skill retrieval infrastructure. November 28 documentation records 101 compiled entries and 9,898 data cards, with ingestion, indexing, provenance, and consumer synchronization mechanisms.
+Knowledge and skill retrieval infrastructure for ingesting, indexing, tracing, and synchronizing source material.
 
-### NDRAP
+### NDrap
 Creator platform with deterministic game engine and exchange architecture. Consolidated monorepo, deterministic engine, exchange subsystem, acoustic judging service, Solidity contracts, and CI architecture.
 
 ### Additional work
