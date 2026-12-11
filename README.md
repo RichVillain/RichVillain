@@ -1,4 +1,4 @@
-# Rich Villain
+# NDvisible Compounds | RichVillain
 
 **Independent Systems & Product Engineer**  
 AI & Agentic Platforms · Developer Infrastructure · Runtime Engineering · Cloud & Edge Systems · Full-Stack SaaS
@@ -41,3 +41,17 @@ VaultGuard / PACE OS (governed ingestion, security controls, owner interface), S
 TypeScript · JavaScript · Node.js · Python · FastAPI · APIs · Supabase · PostgreSQL · Solidity · Playwright · automated testing · container execution · inference gateways · encrypted vaults
 
 *This profile describes designed and implemented systems. It does not imply that every component is currently production-deployed, publicly available, or free of documented remaining gaps. Evidence qualifications apply to all quantified figures.*
+
+## Portfolio continuity
+
+NDvisible Compounds develops independent commercial products alongside shared engineering infrastructure. Existing product identities and milestones are preserved across integrations.
+
+| Portfolio | Purpose |
+|---|---|
+| [NDrap](https://github.com/RichVillain/Ndrap-platform) | Music creator and skill-based competition platform |
+| [PACE OS](https://github.com/RichVillain/PACE-OS) | Governed operating and learning systems |
+| [Level0](https://github.com/RichVillain/level0-protocol) | Execution and knowledge governance |
+| [LoBO](https://github.com/RichVillain/lobo) / [VillainsCo](https://github.com/RichVillain/villains-co) | Shared agent operations and interfaces |
+| [Afterlife](https://github.com/RichVillain/afterlife) | Product and knowledge continuity |
+
+Portfolio operating rules: [AGENTS.md](AGENTS.md). Repository existence does not establish launch, customer adoption or revenue.
