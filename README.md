@@ -49,7 +49,7 @@ NDvisible Compounds develops independent commercial products alongside shared en
 | Portfolio | Purpose |
 |---|---|
 | [NDrap](https://github.com/RichVillain/Ndrap-platform) | Music creator and skill-based competition platform |
-| [PACE OS](https://github.com/RichVillain/PACE-OS) | Governed operating and learning systems |
+| PACE OS | Governed operating and learning systems |
 | [Level0](https://github.com/RichVillain/level0-protocol) | Execution and knowledge governance |
 | [LoBO](https://github.com/RichVillain/lobo) / [VillainsCo](https://github.com/RichVillain/villains-co) | Shared agent operations and interfaces |
 | [Afterlife](https://github.com/RichVillain/afterlife) | Product and knowledge continuity |
