@@ -15,6 +15,27 @@ I build mobile websites for service businesses and check the steps that turn a v
 
 [See a sample handoff](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#example) · [Request a free quote](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request)
 
+## NDvisible Compounds storefronts
+
+Choose a service by the job you need done. Inquiries are free. Confirm the scope and delivery date before paying.
+
+| Need | Store |
+| --- | --- |
+| Mobile website or booking page | [QuickLaunch · $99 or $249](https://ndvisible-quicklaunch-store.vercel.app/?from=github) |
+| A failed GitHub Actions or Vercel release | [Rectify · $350](https://ndvisible-rectify-store.vercel.app/?from=github) |
+| Three customer workflows checked | [ProofDesk · $149](https://ndvisible-proofdesk-store.vercel.app/?from=github) |
+| A visual map of a customer journey | [PACE · $149](https://ndvisible-pace-store.vercel.app/?from=github) |
+| A focused software cleanup | [Simplex Optimization · $99](https://ndvisible-simplex-store.vercel.app/?from=github) |
+| A page layout before development | [Level0 Design · $99](https://ndvisible-level0-design-store.vercel.app/?from=github) |
+
+For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github) and [Property Desk](https://ndvisible-property-desk-store.vercel.app/?from=github) accept interest requests only.
+
+## Free working groups
+
+- [Simplex Open Source](https://ndvisible-simplex-protocol.vercel.app/) · Help a new user get a result. Help the next maintainer check how it happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/4)
+- [Five Senses](https://ndvisible-five-senses.vercel.app/) · Describe how a product feels to use, then check what actually happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/5)
+- [3I Atlas](https://ndvisible-3i-atlas.vercel.app/) · Help define the problems a shared protocol should address. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/6)
+
 ## Selected systems
 
 ### LoBO / VillainsCo
