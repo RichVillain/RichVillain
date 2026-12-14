@@ -1,11 +1,10 @@
-# NDvisible Compounds | RichVillain
+# Kimani Dudley
 
-**Independent Systems & Product Engineer**  
-AI & Agentic Platforms · Developer Infrastructure · Runtime Engineering · Cloud & Edge Systems · Full-Stack SaaS
+**Independent Systems & Product Engineer · NDvisible Compounds**
 
-I design and build multi-product software ecosystems with shared contracts, explicit authority, reusable capabilities, independent runtimes, controlled execution, evidence, and recovery.
+I build mobile-first apps, local AI tools, and release infrastructure. My work spans the interface people use, the runtime that does the work, and the evidence that shows what actually shipped.
 
-Work spans architecture design, implementation across repositories, runtime and SDK development, integration contracts, deployment, quality gates, security controls, audits, and ongoing remediation. Descriptions distinguish completed implementation, verified test evidence, merged or deployed production capability, and proposed or unfinished integration.
+**Explore:** [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
 
 ## Level0 QuickLaunch
 
