@@ -35,6 +35,10 @@ For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github
 
 ## Free working groups
 
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/SIMPLEX-MEMBERS.md"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplex/member.png" alt="Proud member of Simplex Open Source" width="280"></a>
+
+NDvisible Compounds · Founding member · [Join and claim your badge](https://ndvisible-simplex-protocol.vercel.app/#join)
+
 - [Simplex Open Source](https://ndvisible-simplex-protocol.vercel.app/) · Help a new user get a result. Help the next maintainer check how it happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/4)
 - [Five Senses](https://ndvisible-five-senses.vercel.app/) · Describe how a product feels to use, then check what actually happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/5)
 - [3I Atlas](https://ndvisible-3i-atlas.vercel.app/) · Help define the problems a shared protocol should address. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/6)
