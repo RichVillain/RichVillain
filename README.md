@@ -8,15 +8,15 @@ I build mobile-first apps, local AI tools, and release infrastructure. My work s
 
 ## Available for contracts · NDvisible Compounds
 
-I'm opening three immediate client slots for website and application development, debugging and repair, AI integration and business automation, and technical audits. Custom development projects start at $150; fixed-price options are available. If you have a broken application, unfinished project or repetitive process, [request a free quote](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request) so I can assess scope and give you a quote. Existing starter offers below retain their listed prices.
+I'm opening three immediate client slots for website and application development, debugging and repair, AI integration and business automation, and technical audits. Custom development projects start at $150; fixed-price options are available. If you have a broken application, unfinished project or repetitive process, [request a free quote](https://level0-quicklaunch-hub.vercel.app/?src=github#request) so I can assess scope and give you a quote. Existing starter offers below retain their listed prices.
 
 ## Level0 QuickLaunch
 
 I build mobile websites for service businesses and check the steps that turn a visit into a real inquiry. I also help teams recover a failed release.
 
-[Starter Website · $99](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request-page) · [ProofDesk Audit · $149](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request-audit) · [QuickLaunch Kit · $249](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request-launch) · [Release Repair · $350](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request-repair)
+[Starter Website · $99](https://level0-quicklaunch-hub.vercel.app/?src=github#request-page) · [ProofDesk Audit · $149](https://level0-quicklaunch-hub.vercel.app/?src=github#request-audit) · [QuickLaunch Kit · $249](https://level0-quicklaunch-hub.vercel.app/?src=github#request-launch) · [Release Repair · $350](https://level0-quicklaunch-hub.vercel.app/?src=github#request-repair)
 
-[See a sample handoff](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#example) · [Request a free quote](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request)
+[See a sample handoff](https://level0-quicklaunch-hub.vercel.app/?src=github#example) · [Request a free quote](https://level0-quicklaunch-hub.vercel.app/?src=github#request)
 
 ## NDvisible Compounds storefronts
 
@@ -86,7 +86,7 @@ NDvisible Compounds develops independent commercial products alongside shared en
 |---|---|
 | [NDrap](https://github.com/RichVillain/Ndrap-platform) | Music creator and skill-based competition platform |
 | PACE OS | Governed operating and learning systems |
-| [Level0 QuickLaunch](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github) | Independent web studio and project inquiries |
+| [Level0 QuickLaunch](https://level0-quicklaunch-hub.vercel.app/?src=github) | Independent web studio and project inquiries |
 | [Level0](https://github.com/RichVillain/level0-protocol) | Execution and knowledge governance |
 | [LoBO](https://github.com/RichVillain/lobo) / [VillainsCo](https://github.com/RichVillain/villains-co) | Shared agent operations and interfaces |
 | [Afterlife](https://github.com/RichVillain/afterlife) | Product and knowledge continuity |
