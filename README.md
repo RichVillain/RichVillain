@@ -6,6 +6,10 @@ I build mobile-first apps, local AI tools, and release infrastructure. My work s
 
 **Explore:** [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
 
+## Available for contracts · NDvisible Compounds
+
+I'm opening three immediate client slots for website and application development, debugging and repair, AI integration and business automation, and technical audits. Custom development projects start at $150; fixed-price options are available. If you have a broken application, unfinished project or repetitive process, [request a free quote](https://level0-quicklaunch.silverflair32.chatgpt.site/?src=github#request) so I can assess scope and give you a quote. Existing starter offers below retain their listed prices.
+
 ## Level0 QuickLaunch
 
 I build mobile websites for service businesses and check the steps that turn a visit into a real inquiry. I also help teams recover a failed release.
