@@ -39,6 +39,10 @@ Four matched authored planning fixtures, with identical user answers and full in
 
 Across 18 matched stages including retries, revised scope, restricted evidence and two one-file controls, the stateful comparison used 38,802 → 19,626 tokens (49.42% fewer); history replay used 153,669 → 74,930 (51.24% fewer). Already-scoped input increased from 15,168 to 19,626 (29.39% more), and the two one-file controls increased from 282 to 2,600. The tradeoff supports adaptive routing rather than loading full instructions indiscriminately. Fixed authored payloads with semantic-marker checks, not live inference or production cost.
 
+## Routing qualification
+
+The local routing selector matched all **1,308 of 1,308** expected decisions in a controlled input matrix, including 12 malformed inputs. In this deliberately broad matrix, 1,284 selected full processing, 16 scoped retrieval, and 8 direct retrieval. These counts are qualification coverage, not real-world workload proportions; this does not demonstrate deployed model execution or universal correctness.
+
 ## Distribution
 These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
 
