@@ -1,0 +1,30 @@
+# NDvisible Compounds · Brand badges
+
+These are public brand identity marks, not paid membership, certification, security approval, or evidence that every product has been qualified. The Simplex Open Source member badge remains a separate, opt-in recognition.
+
+## BarterSource
+
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a>
+
+**Build · Exchange · Grow.** Two interlocking paths represent mutually useful contribution and exchange. The mark describes the initiative, not a promise of equity, payment, or an operational marketplace. It does not imply a partnership with an outside organization.
+
+[Logo (SVG)](../assets/bartersource/logo.svg) · [Badge (SVG)](../assets/bartersource/badge.svg) · [Logo (PNG)](../assets/bartersource/logo.png) · [Badge (PNG)](../assets/bartersource/badge.png)
+
+## Simplex Pro
+
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
+
+**Source · Structure · Proof.** Nested hexagonal cells encode macro, meso and micro structure, nine orbiting nodes recall the nine Level0 stations, and the central diamond emphasizes the original source. Emerald is the brand color here, not a PASS or a qualification verdict. This mark identifies the engineering standard, not implementation conformance.
+
+[Logo (SVG)](../assets/simplexpro/logo.svg) · [Badge (SVG)](../assets/simplexpro/badge.svg) · [Logo (PNG)](../assets/simplexpro/logo.png) · [Badge (PNG)](../assets/simplexpro/badge.png)
+
+## Display
+
+Use the corresponding mark on NDvisible-owned pages and appropriately authorized affiliated work. Keep the distinct membership badge for actual voluntary members. No other private assets, code or commercial rights are conveyed.
+
+```markdown
+[![BarterSource](https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/bartersource/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource)
+[![Simplex Pro](https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplexpro/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro)
+```
+
+[Simplex Open Source membership and joining instructions](SIMPLEX-MEMBERS.md)
