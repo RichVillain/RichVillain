@@ -41,6 +41,8 @@ For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github
 
 [Explore the initiatives and their badge assets](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md).
 
+[Open initiatives and measured token-economy benchmark](community/OPEN-INITIATIVE-RELEASES.md).
+
 NDvisible Compounds · Founding member · [Join and claim your badge](https://ndvisible-simplex-protocol.vercel.app/#join)
 
 - [Simplex Open Source](https://ndvisible-simplex-protocol.vercel.app/) · Help a new user get a result. Help the next maintainer check how it happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/4)
