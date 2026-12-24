@@ -40,3 +40,19 @@ Use the corresponding mark on NDvisible-owned pages and appropriately authorized
 The iridescent branching prism points to RichVillain’s public GitHub developer profile. It is an NDvisible-designed link, not a GitHub endorsement or certification.
 
 [Badge SVG](../assets/github/badge.svg) · [Badge PNG](../assets/github/badge.png)
+
+## 3I Atlas
+
+<a href="https://ndvisible-3i-atlas.vercel.app/"><img src="../assets/3i-atlas/badge.png" alt="3I Atlas · Anti-slop initiative" width="280"></a>
+
+Emerald comet: a faceted nucleus and three luminous tracks represent examining a proposal from multiple paths. This is a community initiative identity, not a scientific or governance certification. The formal governance integration remains open.
+
+[Logo SVG](../assets/3i-atlas/logo.svg) · [Logo PNG](../assets/3i-atlas/logo.png) · [Badge SVG](../assets/3i-atlas/badge.svg) · [Badge PNG](../assets/3i-atlas/badge.png)
+
+## Five Senses
+
+<a href="https://ndvisible-five-senses.vercel.app/"><img src="../assets/five-senses/badge.png" alt="Five Senses · Observe, Verify, Refine" width="280"></a>
+
+Five distinct sensory symbols converge on a central prism. The mark represents the review practice, not proof that every sensory channel was tested.
+
+[Badge SVG](../assets/five-senses/badge.svg) · [Badge PNG](../assets/five-senses/badge.png)

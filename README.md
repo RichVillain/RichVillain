@@ -37,7 +37,9 @@ For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github
 
 ## Free working groups
 
-[Explore the two initiatives and their badge assets](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md).
+<a href="https://ndvisible-3i-atlas.vercel.app/"><img src="./assets/3i-atlas/badge.png" alt="3I Atlas · Anti-slop initiative" width="190"></a> <a href="https://ndvisible-five-senses.vercel.app/"><img src="./assets/five-senses/badge.png" alt="Five Senses · Observe, Verify, Refine" width="190"></a>
+
+[Explore the initiatives and their badge assets](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md).
 
 NDvisible Compounds · Founding member · [Join and claim your badge](https://ndvisible-simplex-protocol.vercel.app/#join)
 
