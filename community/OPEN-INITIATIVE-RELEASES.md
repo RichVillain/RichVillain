@@ -29,6 +29,10 @@ Both use an exact OpenAI-compatible tokenizer. The six-task check retained all 2
 
 Four matched authored planning fixtures, with identical user answers and full integrated instruction overhead, compared full-context input against scoped retrieval, integrated planning and compact labels. All 52 plan-anchor checks passed; 24 questions and 16 plan items remained. The combined result is **36,887 → 13,397 text tokens (63.68%)** with skills loaded once, or **38,381 → 18,365 (52.15%)** with skills reloaded every task. Response tokens fell from 716 to 438 (38.83%). A separate eight-record label comparison retained 39 field values and source pointers: 585 → 390 tokens (33.3%); bracketed badge notation used 428. Results are fixed-payload tokenizer counts, not autonomous retrieval, human comprehension, production usage or financial savings. No private source, skill text or proprietary implementation is disclosed.
 
+## Simplex Pro · communication benchmark
+
+![Verbose prose 585 tokens, compact labels 390 tokens, badge notation 428 tokens; 33.3% text-token reduction in eight fixed records with 39 field values retained](simplex-pro-communication-benchmark.svg)
+
 ## Distribution
 These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
 
