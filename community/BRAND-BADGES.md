@@ -8,6 +8,14 @@ These are public brand identity marks, not paid membership, certification, secur
 
 **Build · Exchange · Grow.** Two interlocking paths represent mutually useful contribution and exchange. The mark describes the initiative, not a promise of equity, payment, or an operational marketplace. It does not imply a partnership with an outside organization.
 
+**Fictional contribution example · not a live exchange**
+
+1. **Bring:** Contributor A offers a reproducible accessibility bug report for a public project; Contributor B offers a README correction.
+2. **Do:** Agree on the two deliverables and acceptance checks before work starts. Each shares their completed revision for the other to review.
+3. **See:** Keep a link to each accepted contribution and record what each person received. No exchange is complete merely because somebody posts a proposal.
+
+This is an illustrative collaboration pattern, not a reported transaction, operational marketplace, payment, equity offer, or grant of rights.
+
 [Logo (SVG)](../assets/bartersource/logo.svg) · [Badge (SVG)](../assets/bartersource/badge.svg) · [Logo (PNG)](../assets/bartersource/logo.png) · [Badge (PNG)](../assets/bartersource/badge.png)
 
 ## Simplex Pro
