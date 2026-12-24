@@ -35,7 +35,7 @@ For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github
 
 ## Free working groups
 
-<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a> <a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a> <a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
 
 [Explore the two initiatives and their badge assets](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md).
 

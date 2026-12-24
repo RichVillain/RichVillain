@@ -4,7 +4,7 @@ These are public brand identity marks, not paid membership, certification, secur
 
 ## BarterSource
 
-<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a>
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a>
 
 **Build · Exchange · Grow.** Two interlocking paths represent mutually useful contribution and exchange. The mark describes the initiative, not a promise of equity, payment, or an operational marketplace. It does not imply a partnership with an outside organization.
 
@@ -12,7 +12,7 @@ These are public brand identity marks, not paid membership, certification, secur
 
 ## Simplex Pro
 
-<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
 
 **Source · Structure · Proof.** Nested hexagonal cells encode macro, meso and micro structure, nine orbiting nodes recall the nine Level0 stations, and the central diamond emphasizes the original source. Emerald is the brand color here, not a PASS or a qualification verdict. This mark identifies the engineering standard, not implementation conformance.
 
@@ -27,8 +27,8 @@ Glass depth, bevels, occluding exchange paths, spectral refraction, nested geome
 Use the corresponding mark on NDvisible-owned pages and appropriately authorized affiliated work. Keep the distinct membership badge for actual voluntary members. No other private assets, code or commercial rights are conveyed.
 
 ```markdown
-[![BarterSource](https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/bartersource/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource)
-[![Simplex Pro](https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplexpro/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro)
+[![BarterSource](https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/bartersource/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource)
+[![Simplex Pro](https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/simplexpro/badge.png)](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro)
 ```
 
 [Simplex Open Source membership and joining instructions](SIMPLEX-MEMBERS.md)
