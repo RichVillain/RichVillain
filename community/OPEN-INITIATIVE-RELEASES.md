@@ -23,6 +23,12 @@ A controlled test on a 21-file Simplex Pro document snapshot compared repeated f
 
 Both use an exact OpenAI-compatible tokenizer. The six-task check retained all 27 selected source-evidence checkpoints. These are deterministic token counts, not production model usage, generated-answer quality, latency or financial savings. A one-file task became more expensive with an unnecessary index, so the strategy must choose context depth appropriately. Next step: matched runtime tasks with independent outcome checks and full usage accounting.
 
+## Simplex Pro · combined planning and visual communication
+
+![Simplex Pro combined benchmark: 63.68% total text-token reduction with skill reuse, 52.15% with skill reload, 38.83% response reduction, and 33.3% in a separate communication-only test](simplex-pro-token-benchmark.svg)
+
+Four matched authored planning fixtures, with identical user answers and full original skill overhead, compared full-context input against scoped retrieval, Caveman, Grill Me and compact labels. All 52 plan-anchor checks passed; 24 questions and 16 plan items remained. The combined result is **36,887 → 13,397 text tokens (63.68%)** with skills loaded once, or **38,381 → 18,365 (52.15%)** with skills reloaded every task. Response tokens fell from 716 to 438 (38.83%). A separate eight-record label comparison retained 39 field values and source pointers: 585 → 390 tokens (33.3%); bracketed badge notation used 428. Results are fixed-payload tokenizer counts, not autonomous retrieval, human comprehension, production usage or financial savings. No private source, skill text or proprietary implementation is disclosed.
+
 ## Distribution
 These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
 
