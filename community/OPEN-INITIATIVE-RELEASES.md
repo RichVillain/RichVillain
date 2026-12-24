@@ -43,6 +43,12 @@ Across 18 matched stages including retries, revised scope, restricted evidence a
 
 The local routing selector matched all **1,308 of 1,308** expected decisions in a controlled input matrix, including 12 malformed inputs. In this deliberately broad matrix, 1,284 selected full processing, 16 scoped retrieval, and 8 direct retrieval. These counts are qualification coverage, not real-world workload proportions; this does not demonstrate deployed model execution or universal correctness.
 
+## Simplex Pro · delta reference and lightweight intake
+
+![Delta reference benchmark: 11,314 repeated text tokens versus 3,178 including acknowledgments, 71.91% fewer; one pinned-source intake 1,329 versus 188](simplex-pro-delta-benchmark.svg)
+
+A six-turn fixture with 20 synthetic reference records retained exact reconstruction and included acknowledgment tokens (11,314 → 3,178, 71.91% fewer). A separate actual local loader read one exact pinned source and no extra index or full instructions: 188 versus 1,329 tokens with full instruction overhead; plain direct was 171. Controlled counts, not live model spend or a universal savings guarantee.
+
 ## Distribution
 These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
 
