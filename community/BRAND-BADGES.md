@@ -32,3 +32,11 @@ Use the corresponding mark on NDvisible-owned pages and appropriately authorized
 ```
 
 [Simplex Open Source membership and joining instructions](SIMPLEX-MEMBERS.md)
+
+## GitHub developer profile
+
+<a href="https://github.com/RichVillain"><img src="../assets/github/badge.png" alt="GitHub · RichVillain · Explore code" width="190"></a>
+
+The iridescent branching prism points to RichVillain’s public GitHub developer profile. It is an NDvisible-designed link, not a GitHub endorsement or certification.
+
+[Badge SVG](../assets/github/badge.svg) · [Badge PNG](../assets/github/badge.png)

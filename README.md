@@ -2,6 +2,8 @@
 
 **Independent Systems & Product Engineer · NDvisible Compounds**
 
+<a href="https://github.com/RichVillain/RichVillain/blob/main/community/SIMPLEX-MEMBERS.md"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplex/member.png" alt="Proud member of Simplex Open Source" width="190"></a> <a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="190"></a> <a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="190"></a> <a href="https://github.com/RichVillain"><img src="./assets/github/badge.png" alt="GitHub · RichVillain · Explore code" width="190"></a>
+
 I build mobile-first apps, local AI tools, and release infrastructure. My work spans the interface people use, the runtime that does the work, and the evidence that shows what actually shipped.
 
 **Explore:** [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
@@ -35,11 +37,7 @@ For future releases, [LoBO](https://ndvisible-lobo-store.vercel.app/?from=github
 
 ## Free working groups
 
-<a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#bartersource"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/bartersource/badge.png" alt="BarterSource · Build, Exchange, Grow" width="280"></a> <a href="https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md#simplex-pro"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/c56bcd82fa4e5bd533bf1b6b8002125fc6b6b24f/assets/simplexpro/badge.png" alt="Simplex Pro · Source, Structure, Proof" width="280"></a>
-
 [Explore the two initiatives and their badge assets](https://github.com/RichVillain/RichVillain/blob/main/community/BRAND-BADGES.md).
-
-<a href="https://github.com/RichVillain/RichVillain/blob/main/community/SIMPLEX-MEMBERS.md"><img src="https://raw.githubusercontent.com/RichVillain/RichVillain/main/assets/simplex/member.png" alt="Proud member of Simplex Open Source" width="280"></a>
 
 NDvisible Compounds · Founding member · [Join and claim your badge](https://ndvisible-simplex-protocol.vercel.app/#join)
 
