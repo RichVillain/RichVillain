@@ -18,6 +18,10 @@ These are public brand identity marks, not paid membership, certification, secur
 
 [Logo (SVG)](../assets/simplexpro/logo.svg) · [Badge (SVG)](../assets/simplexpro/badge.svg) · [Logo (PNG)](../assets/simplexpro/logo.png) · [Badge (PNG)](../assets/simplexpro/badge.png)
 
+## Glass / optical edition
+
+Glass depth, bevels, occluding exchange paths, spectral refraction, nested geometric cells and fine interference lines reinforce the existing symbols without changing their meaning. The central diamond is not a verification indicator. The badges retain their standard 280 × 64 display proportions, with high-resolution PNG and editable SVG exports. The first flat edition remains in Git history.
+
 ## Display
 
 Use the corresponding mark on NDvisible-owned pages and appropriately authorized affiliated work. Keep the distinct membership badge for actual voluntary members. No other private assets, code or commercial rights are conveyed.

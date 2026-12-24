@@ -1,5 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#f4df9a"/><stop offset="1" stop-color="#e1ae54"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#92f4e2"/><stop offset="1" stop-color="#32b9a7"/></linearGradient></defs>
-<rect width="64" height="64" rx="13" fill="#08191c" stroke="#428c86" stroke-width="1"/>
-<path d="M10 31 24 14h19l11 11-10 10H27l-7-7 5-5h14" fill="none" stroke="url(#a)" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="m54 33-14 17H21L10 39l10-10h17l7 7-5 5H25" fill="none" stroke="url(#b)" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="32" cy="32" r="2.9" fill="#f1fcf9"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#213d4b"/><stop offset=".28" stop-color="#07151c"/><stop offset=".66" stop-color="#0a1725"/><stop offset="1" stop-color="#326353"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff9cc"/><stop offset=".17" stop-color="#ffd46e"/><stop offset=".44" stop-color="#876230"/><stop offset=".57" stop-color="#fff8d9"/><stop offset=".79" stop-color="#e3a842"/><stop offset="1" stop-color="#8c6638"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ebfffc"/><stop offset=".22" stop-color="#84e4e2"/><stop offset=".45" stop-color="#217c89"/><stop offset=".56" stop-color="#b8fff2"/><stop offset=".78" stop-color="#3cb4a2"/><stop offset="1" stop-color="#31595c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5fffd"/><stop offset=".2" stop-color="#7bffc6"/><stop offset=".47" stop-color="#315474"/><stop offset=".65" stop-color="#b3e9ff"/><stop offset=".8" stop-color="#60eaaa"/><stop offset="1" stop-color="#d2f6a1"/></linearGradient>
+<linearGradient id="jade" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#efffd2"/><stop offset=".24" stop-color="#83fab9"/><stop offset=".45" stop-color="#1c694c"/><stop offset=".63" stop-color="#acffe5"/><stop offset="1" stop-color="#37896e"/></linearGradient>
+<linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".48"/><stop offset=".43" stop-color="#acfff1" stop-opacity=".04"/><stop offset=".5" stop-color="#e4feff" stop-opacity=".22"/><stop offset="1" stop-color="#8effaa" stop-opacity=".04"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#d9fff6" stop-opacity=".8"/><stop offset=".25" stop-color="#78ffac" stop-opacity=".36"/><stop offset="1" stop-color="#42d6a9" stop-opacity="0"/></radialGradient>
+<clipPath id="tileClip"><rect x="1" y="1" width="62" height="62" rx="13"/></clipPath>
+</defs><rect x=".75" y=".75" width="62.5" height="62.5" rx="13" fill="url(#tile)" stroke="url(#edge)" stroke-width="1.5"/>
+<g clip-path="url(#tileClip)"><path d="M-4 8 72 43M-5 12 72 47M-6 16 72 51" stroke="#b8fff8" stroke-opacity=".055" stroke-width=".7"/><ellipse cx="32" cy="33" rx="26" ry="24" fill="url(#core)"/>
+<path d="M3 2H61L4 34Z" fill="#c7fffb" opacity=".05"/></g><g stroke-linejoin="round" stroke-linecap="round">
+<path d="M8 34 23 16 43 16 53 26 43 38 27 38 20 31 25 26 38 26" fill="none" stroke="#000a12" stroke-width="9" opacity=".68" transform="translate(0 3)"/>
+<path d="M56 32 41 50 21 50 10 40 21 28 37 28 44 35 39 40 26 40" fill="none" stroke="#000a12" stroke-width="9" opacity=".72" transform="translate(0 3)"/>
+<path d="M8 34 23 16 43 16 53 26 43 38 27 38 20 31 25 26 38 26" fill="none" stroke="url(#gold)" stroke-width="6.6"/>
+<path d="M56 32 41 50 21 50 10 40 21 28 37 28 44 35 39 40 26 40" fill="none" stroke="url(#cyan)" stroke-width="6.6"/>
+<!-- front gold facet occludes the lower cyan segment to create a braided, impossible exchange -->
+<path d="M41 16 53 26 43 38 34 38" fill="none" stroke="#0b1a22" stroke-width="8.7"/>
+<path d="M41 16 53 26 43 38 34 38" fill="none" stroke="url(#gold)" stroke-width="6.6"/>
+<path d="M9 32 24 15 42 15 51 25M11 39 21 27 36 27M40 49 22 49 12 39M46 36 52 29" stroke="#ffffff" stroke-opacity=".66" stroke-width="1.1" fill="none"/>
+<path d="M8 35 23 19M56 33 42 51" stroke="#30cbed" stroke-opacity=".65" stroke-width=".6" fill="none"/>
+<path d="M25 31 32 25 39 31 32 37Z" fill="#eaffef" opacity=".62" stroke="#ffffff" stroke-width=".6"/>
+</g><g clip-path="url(#tileClip)" pointer-events="none"><path d="M0 2H62L2 39Z" fill="url(#lens)" opacity=".25"/><path d="M3 13 14 3H50M62 49l-10 12H20" fill="none" stroke="#dcfffc" stroke-width=".9" stroke-opacity=".72"/><path d="M7 58 57 7" stroke="#82e9e8" stroke-opacity=".12" stroke-width="1.4"/></g></svg>
