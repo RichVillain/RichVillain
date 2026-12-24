@@ -33,6 +33,12 @@ Four matched authored planning fixtures, with identical user answers and full in
 
 ![Verbose prose 585 tokens, compact labels 390 tokens, badge notation 428 tokens; 33.3% text-token reduction in eight fixed records with 39 field values retained](simplex-pro-communication-benchmark.svg)
 
+## Simplex Pro · complex workflow benchmark
+
+![Complex fixed-payload workflow benchmark: 49.42% fewer tokens with retained state, 51.24% fewer with history replay; small-task controls show overhead can increase tokens](simplex-pro-complex-benchmark.svg)
+
+Across 18 matched stages including retries, revised scope, restricted evidence and two one-file controls, the stateful comparison used 38,802 → 19,626 tokens (49.42% fewer); history replay used 153,669 → 74,930 (51.24% fewer). Already-scoped input increased from 15,168 to 19,626 (29.39% more), and the two one-file controls increased from 282 to 2,600. The tradeoff supports adaptive routing rather than loading full instructions indiscriminately. Fixed authored payloads with semantic-marker checks, not live inference or production cost.
+
 ## Distribution
 These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
 
