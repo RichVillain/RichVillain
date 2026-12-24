@@ -6,7 +6,7 @@
 
 I build mobile-first apps, local AI tools, and release infrastructure. My work spans the interface people use, the runtime that does the work, and the evidence that shows what actually shipped.
 
-**Explore:** [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
+**Explore:** [Interactive portfolio](https://kimanidudley.netlify.app/) · [Full storefront directory](https://ndvisible-storefront-onboarding.vercel.app/) · [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
 
 ## Available for contracts · NDvisible Compounds
 
