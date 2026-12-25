@@ -1,0 +1,20 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Simplex Open Source community | NDvisible Compounds",
+  "home_page_url": "https://ndvisible-simplex-protocol.vercel.app/",
+  "feed_url": "https://ndvisible-simplex-protocol.vercel.app/feed.json",
+  "items": [
+    {
+      "id": "https://ndvisible-simplex-protocol.vercel.app/#example",
+      "url": "https://ndvisible-simplex-protocol.vercel.app/#example",
+      "title": "Try the two-reader check",
+      "content_text": "A contact form can show a green check even if the message never arrived. Ask a new user to save the reference. Ask the maintainer to find exactly one matching record in the test inbox."
+    },
+    {
+      "id": "https://ndvisible-simplex-protocol.vercel.app/#join",
+      "url": "https://ndvisible-simplex-protocol.vercel.app/#join",
+      "title": "Simplex community · Try a README with two readers",
+      "content_text": "Help a new user get a result. Help the next maintainer check how it happened."
+    }
+  ]
+}

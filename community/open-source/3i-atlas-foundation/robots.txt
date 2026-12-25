@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ndvisible-3i-atlas.vercel.app/sitemap.xml

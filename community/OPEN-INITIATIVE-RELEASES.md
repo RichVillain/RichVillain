@@ -65,7 +65,7 @@ The local routing selector matched all **1,308 of 1,308** expected decisions in 
 
 A six-turn fixture with 20 synthetic reference records retained exact reconstruction and included acknowledgment tokens (11,314 → 3,178, 71.91% fewer). A separate actual local loader read one exact pinned source and no extra index or full instructions: 188 versus 1,329 tokens with full instruction overhead; plain direct was 171. Controlled counts, not live model spend or a universal savings guarantee.
 
-## Distribution
-These links describe community initiatives; they do not announce a completed GitHub release, grant new licenses, imply operational certification, or expose private source. Public release candidates are being prepared with explicit rights and version records. Brand identity is separate from code and documentation licensing.
+## Distribution · scoped source candidates
+[Public-scope publication review](open-source/README.md) contains the selected Simplex Open Source, 3I Atlas and Five Senses static source and documentation candidates. Their path-specific notices identify the exact Apache-2.0 or CC BY 4.0 grants; those grants do not apply to the whole repository or any proprietary edition. This is not a completed GitHub release, commercial product qualification, external adoption, or certification. BarterSource and DOOM remain separate distribution boundaries. Brand identity, logos and private research are excluded.
 
 [Developer portfolio](https://kimanidudley.netlify.app/) · [NDvisible storefronts](https://ndvisible-storefront-onboarding.vercel.app/) · [Brand marks](BRAND-BADGES.md)
