@@ -12,7 +12,7 @@ I build mobile-first apps, local AI tools, and release infrastructure. My work s
 
 **Free community edition · Testers and contributors wanted.** Building a cinematic, mobile-first way to connect tools and review developer handoffs. If you follow my work or build in this space, I welcome your input on mobile usability, accessibility, developer tools, and documentation. The public runnable release is still pending; the invitation is open now.
 
-[Join the DOOM community invitation](https://github.com/RichVillain/RichVillain/issues/7)
+[Join the DOOM community invitation](https://github.com/RichVillain/RichVillain/issues/7) · [PDF explainer](community/doom/DOOM-Community-Collaborator-Explainer.pdf) · [Cinematic video](community/doom/DOOM-Community-Explainer-Social.mp4)
 
 ## Available for contracts · NDvisible Compounds
 
