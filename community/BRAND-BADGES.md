@@ -64,3 +64,9 @@ Emerald comet: a faceted nucleus and three luminous tracks represent examining a
 Five distinct sensory symbols converge on a central prism. The mark represents the review practice, not proof that every sensory channel was tested.
 
 [Badge SVG](../assets/five-senses/badge.svg) · [Badge PNG](../assets/five-senses/badge.png)
+
+## External community participation
+
+The [participation badges](OPEN-INITIATIVE-RELEASES.md#external-community-participation) are original NDvisible status labels rather than logos from outside organizations. They identify an account-level relationship only. They cannot be reused to claim membership, approval, sponsorship, or partnership without separate evidence. Third-party trademark rights remain with their respective owners.
+
+[Slack joined](../assets/community/slack-joined.svg) · [Individual member](../assets/community/individual-member.svg) · [Developer program](../assets/community/developer-program.svg)

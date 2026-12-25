@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40" role="img" aria-labelledby="title">
+<title id="title">DEVELOPER PROGRAM</title>
+<rect x="1" y="1" width="142" height="38" rx="5" fill="#101923" stroke="#334155"/>
+<path d="M9 9h9l7 11-7 11H9l7-11Z" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
+<circle cx="16" cy="20" r="2.5" fill="#c4b5fd"/>
+<text x="30" y="24" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#c4b5fd">DEVELOPER PROGRAM</text>
+</svg>
