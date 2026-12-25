@@ -55,6 +55,20 @@ NDvisible Compounds · Founding member · [Join and claim your badge](https://nd
 - [Five Senses](https://ndvisible-five-senses.vercel.app/) · Describe how a product feels to use, then check what actually happened. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/5)
 - [3I Atlas](https://ndvisible-3i-atlas.vercel.app/) · Help define the problems a shared protocol should address. [Join the discussion](https://github.com/RichVillain/RichVillain/issues/6)
 
+## External community participation
+
+Account-level participation checked December 25, 2026. These independent NDvisible status badges describe scope, not outside-issued credentials.
+
+| Open community | Open community |
+| --- | --- |
+| <a href="https://openjsf.org/collaboration">OpenJS Foundation</a><br><img src="./assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>NDvisible Compounds</sub> | <a href="https://owasp.org/slack/invite">OWASP</a><br><img src="./assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>Level0 public software</sub> |
+| <a href="https://openssf.org/getinvolved/">OpenSSF</a><br><img src="./assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>Level0 public software</sub> | <a href="https://www.internetsociety.org/become-a-member/">Internet Society</a><br><img src="./assets/community/individual-member.svg" alt="Individual member" width="144" height="40"><br><sub>Individual account</sub> |
+| <a href="https://developers.redhat.com/about">Red Hat Developer</a><br><img src="./assets/community/developer-program.svg" alt="Developer program" width="144" height="40"><br><sub>Individual account</sub> | |
+
+Community workspace access is not formal corporate membership, sponsorship, certification, project acceptance, or endorsement. The Level0 entries concern public software participation only, not Level0 research or Level0 Design. Individual memberships and developer-program access do not transfer to companies or projects.
+
+[Community participation details and usage notes](community/OPEN-INITIATIVE-RELEASES.md#external-community-participation).
+
 ## Selected systems
 
 ### LoBO / VillainsCo

@@ -12,6 +12,22 @@ Our public community work is organized into distinct initiatives. Explore the ex
 | DOOM | Free developer workflow experience | Community release candidate; runnable public release not yet verified · [Volunteer as a founding tester or contributor](https://github.com/RichVillain/RichVillain/issues/7) |
 | Simplex Pro | Private major edition of Simplex | Proprietary; not a public source release |
 
+## External community participation
+
+Account-level participation checked December 25, 2026. These independent NDvisible status badges describe scope, not outside-issued credentials.
+
+| Open community | Open community |
+| --- | --- |
+| <a href="https://openjsf.org/collaboration">OpenJS Foundation</a><br><img src="../assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>NDvisible Compounds</sub> | <a href="https://owasp.org/slack/invite">OWASP</a><br><img src="../assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>Level0 public software</sub> |
+| <a href="https://openssf.org/getinvolved/">OpenSSF</a><br><img src="../assets/community/slack-joined.svg" alt="Slack community joined" width="144" height="40"><br><sub>Level0 public software</sub> | <a href="https://www.internetsociety.org/become-a-member/">Internet Society</a><br><img src="../assets/community/individual-member.svg" alt="Individual member" width="144" height="40"><br><sub>Individual account</sub> |
+| <a href="https://developers.redhat.com/about">Red Hat Developer</a><br><img src="../assets/community/developer-program.svg" alt="Developer program" width="144" height="40"><br><sub>Individual account</sub> | |
+
+Community workspace access is not formal corporate membership, sponsorship, certification, project acceptance, or endorsement. The Level0 entries concern public software participation only, not Level0 research or Level0 Design. Individual memberships and developer-program access do not transfer to companies or projects.
+
+### Badge usage
+
+The three original status pictograms contain no third-party logos or stylized marks. Organization names are plain reference links. Participation status was checked against account records; those records contain private details and are not published. Official links explain the programs, not our individual account status. Refer to each organization's current usage guidance before displaying its own marks: [OpenJS Foundation](https://trademark-policy.openjsf.org/) · [OWASP](https://owasp.org/policy/owasp-word-mark-usage-guidelines) · [OpenSSF](https://openssf.org/about/brand-guidelines/) · [Internet Society](https://www.internetsociety.org/sharing-our-content/) · [Red Hat](https://www.redhat.com/en/about/trademark-guidelines-and-policies).
+
 ## Token economy · research benchmark, December 24, 2026
 
 A controlled test on a 21-file Simplex Pro document snapshot compared repeated full-context input against scoped exact-source retrieval.
