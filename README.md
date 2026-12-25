@@ -8,6 +8,12 @@ I build mobile-first apps, local AI tools, and release infrastructure. My work s
 
 **Explore:** [Interactive portfolio](https://kimanidudley.netlify.app/) · [Full storefront directory](https://ndvisible-storefront-onboarding.vercel.app/) · [Selected systems](#selected-systems) · [Work with me](#level0-quicklaunch) · [Open communities](#free-working-groups)
 
+## DOOM · Founding community call
+
+**Free community edition · Testers and contributors wanted.** Building a cinematic, mobile-first way to connect tools and review developer handoffs. If you follow my work or build in this space, I welcome your input on mobile usability, accessibility, developer tools, and documentation. The public runnable release is still pending; the invitation is open now.
+
+[Join the DOOM community invitation](https://github.com/RichVillain/RichVillain/issues/7)
+
 ## Available for contracts · NDvisible Compounds
 
 I'm opening three immediate client slots for website and application development, debugging and repair, AI integration and business automation, and technical audits. Custom development projects start at $150; fixed-price options are available. If you have a broken application, unfinished project or repetitive process, [request a free quote](https://level0-quicklaunch-hub.vercel.app/?src=github#request) so I can assess scope and give you a quote. Existing starter offers below retain their listed prices.
