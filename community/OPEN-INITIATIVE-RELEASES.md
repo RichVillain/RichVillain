@@ -9,7 +9,7 @@ Our public community work is organized into distinct initiatives. Explore the ex
 | 3I Atlas | Anti-slop initiative: evaluate claims, sources and outcomes | [Open initiative](https://ndvisible-3i-atlas.vercel.app/) · [Discussion](https://github.com/RichVillain/RichVillain/issues/6) |
 | Five Senses | A review practice for how software feels and what actually works | [Open initiative](https://ndvisible-five-senses.vercel.app/) · [Discussion](https://github.com/RichVillain/RichVillain/issues/5) |
 | BarterSource | Open collaboration and contribution exchange | [Identity and founding initiative](BRAND-BADGES.md#bartersource) |
-| DOOM | Free developer workflow experience | Community release candidate; runnable public release not yet verified |
+| DOOM | Free developer workflow experience | Community release candidate; runnable public release not yet verified · [Volunteer as a founding tester or contributor](https://github.com/RichVillain/RichVillain/issues/7) |
 | Simplex Pro | Private major edition of Simplex | Proprietary; not a public source release |
 
 ## Token economy · research benchmark, December 24, 2026
