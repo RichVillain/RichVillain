@@ -1,0 +1,20 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "3I Atlas community | NDvisible Compounds",
+  "home_page_url": "https://ndvisible-3i-atlas.vercel.app/",
+  "feed_url": "https://ndvisible-3i-atlas.vercel.app/feed.json",
+  "items": [
+    {
+      "id": "https://ndvisible-3i-atlas.vercel.app/#example",
+      "url": "https://ndvisible-3i-atlas.vercel.app/#example",
+      "title": "Open question for contributors",
+      "content_text": "Two teams give different names to the same stage in a customer journey. Would sharing the names resolve the problem, or do they disagree about when that stage ends? Propose a test that distinguishes the two."
+    },
+    {
+      "id": "https://ndvisible-3i-atlas.vercel.app/#join",
+      "url": "https://ndvisible-3i-atlas.vercel.app/#join",
+      "title": "3I Atlas community · Propose a use case or a counterexample",
+      "content_text": "Help define the problems a shared protocol should address."
+    }
+  ]
+}

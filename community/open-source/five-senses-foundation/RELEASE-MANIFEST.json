@@ -1,0 +1,79 @@
+{
+  "name": "Five-Senses-Public-Foundation-Source",
+  "status": "private release review; not published",
+  "source": {
+    "origin": "Five-Senses-Founding-Edition-v0.1.0-rc.1.zip",
+    "original_file_sha256": {
+      "feed.json": "3548ef194d1a08c7cb3903bc45470d155ae14715dd15b9a0f515c0c1cf6cf408",
+      "feed.xml": "e95b789df3113dd600d0b4b104339e1f0d5624983fce4746c01f5e8a9babe70d",
+      "index.html": "2ed4b3e043736a269408198d4c1c7f11a190910bbb2b26e7a55dc9642a90a57f",
+      "robots.txt": "595e00ab642d2ab43c27f3916d9664c79cc411637281682a93eda7e39792a5d2",
+      "site.css": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88",
+      "sitemap.xml": "dfe1c34df796ab7901bc90d1e53ae4382a7d9af983b9cf7456903dd2e026c7ec",
+      "widget.html": "78a01132ab97225d06289e764958213dec0f953ac8275abdea2643d97c182a89"
+    },
+    "live_public_reference": "https://ndvisible-five-senses.vercel.app/"
+  },
+  "scope": {
+    "feed.json": "CC-BY-4.0",
+    "feed.xml": "CC-BY-4.0",
+    "index.html": "Apache-2.0",
+    "robots.txt": "Apache-2.0",
+    "site.css": "Apache-2.0",
+    "sitemap.xml": "Apache-2.0",
+    "widget.html": "Apache-2.0",
+    "README.md": "CC-BY-4.0"
+  },
+  "excluded": [
+    "all brand artwork and photos",
+    "private research, proprietary editions or private history",
+    "contact email and commercial house ads",
+    "third-party assets"
+  ],
+  "files": {
+    "LICENSES/Apache-2.0.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "NOTICE.md": {
+      "bytes": 578,
+      "sha256": "eb44dcda94c4037b8b9d35caa5afefc0d64f1976da956a6d6ecaa0ec0d1aed56"
+    },
+    "README.md": {
+      "bytes": 476,
+      "sha256": "60ea623217bbe87794a648d6a04a0a68864fe647c66b4c1216733aace6cd9419"
+    },
+    "feed.json": {
+      "bytes": 993,
+      "sha256": "3548ef194d1a08c7cb3903bc45470d155ae14715dd15b9a0f515c0c1cf6cf408"
+    },
+    "feed.xml": {
+      "bytes": 1118,
+      "sha256": "e95b789df3113dd600d0b4b104339e1f0d5624983fce4746c01f5e8a9babe70d"
+    },
+    "index.html": {
+      "bytes": 5683,
+      "sha256": "63af60c3b6452963eb7fae0dcfab243aa4266d53dae3560f6fc9ad674585413b"
+    },
+    "robots.txt": {
+      "bytes": 85,
+      "sha256": "595e00ab642d2ab43c27f3916d9664c79cc411637281682a93eda7e39792a5d2"
+    },
+    "site.css": {
+      "bytes": 6681,
+      "sha256": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88"
+    },
+    "sitemap.xml": {
+      "bytes": 132,
+      "sha256": "dfe1c34df796ab7901bc90d1e53ae4382a7d9af983b9cf7456903dd2e026c7ec"
+    },
+    "widget.html": {
+      "bytes": 1235,
+      "sha256": "9cefb404ca3bb9ae3b14f74def58d6bd5d0bf5ca3800c8272d24b4c0670eac96"
+    }
+  }
+}

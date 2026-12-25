@@ -1,0 +1,79 @@
+{
+  "name": "3I-Atlas-Public-Foundation-Source",
+  "status": "private release review; not published",
+  "source": {
+    "origin": "3I-Atlas-Founding-Edition-v0.1.0-rc.1.zip",
+    "original_file_sha256": {
+      "feed.json": "347665f93fc41363e3a89b85cd7d40c73a44a290155b0364bbce2a4aa5fb9fa9",
+      "feed.xml": "de0896c8939d40709c1fbf6c9482b0124e4ae8d6b2969bc93c6a98aed1917070",
+      "index.html": "8ba477d6e69093d2a6ae553c84f3661ccea3828f646ad01bdc3a18902b0e2822",
+      "robots.txt": "b42892ed32f9c68aa2889706495cd8ce2a48cc88457d96dbded2556f1052a2d9",
+      "site.css": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88",
+      "sitemap.xml": "9893d7237ddc58aa2153dd9a03a0bd66f2b1673ef371c01aaf460b486770f309",
+      "widget.html": "58a37c6a86e48731b4bf7f0f6f82e678d232820b8c45b5931b33f8631eb6aeaa"
+    },
+    "live_public_reference": "https://ndvisible-3i-atlas.vercel.app/"
+  },
+  "scope": {
+    "feed.json": "CC-BY-4.0",
+    "feed.xml": "CC-BY-4.0",
+    "index.html": "Apache-2.0",
+    "robots.txt": "Apache-2.0",
+    "site.css": "Apache-2.0",
+    "sitemap.xml": "Apache-2.0",
+    "widget.html": "Apache-2.0",
+    "README.md": "CC-BY-4.0"
+  },
+  "excluded": [
+    "all brand artwork and photos",
+    "private research, proprietary editions or private history",
+    "contact email and commercial house ads",
+    "third-party assets"
+  ],
+  "files": {
+    "LICENSES/Apache-2.0.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "NOTICE.md": {
+      "bytes": 578,
+      "sha256": "eb44dcda94c4037b8b9d35caa5afefc0d64f1976da956a6d6ecaa0ec0d1aed56"
+    },
+    "README.md": {
+      "bytes": 470,
+      "sha256": "2b22ee51b3e3e65a61641b189d34034aed65b4eadb3ac0401e8c16888838fd78"
+    },
+    "feed.json": {
+      "bytes": 962,
+      "sha256": "347665f93fc41363e3a89b85cd7d40c73a44a290155b0364bbce2a4aa5fb9fa9"
+    },
+    "feed.xml": {
+      "bytes": 1090,
+      "sha256": "de0896c8939d40709c1fbf6c9482b0124e4ae8d6b2969bc93c6a98aed1917070"
+    },
+    "index.html": {
+      "bytes": 5586,
+      "sha256": "eb3c0606e253ac5f9c6747f8d34cc7bb0cc7f41c7a9e41ebc61460a0c53bf985"
+    },
+    "robots.txt": {
+      "bytes": 82,
+      "sha256": "b42892ed32f9c68aa2889706495cd8ce2a48cc88457d96dbded2556f1052a2d9"
+    },
+    "site.css": {
+      "bytes": 6681,
+      "sha256": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88"
+    },
+    "sitemap.xml": {
+      "bytes": 129,
+      "sha256": "9893d7237ddc58aa2153dd9a03a0bd66f2b1673ef371c01aaf460b486770f309"
+    },
+    "widget.html": {
+      "bytes": 1199,
+      "sha256": "f04de3d6b81b86875a00f9e8a6c2ad7cef2f6c8062cc5d7a35c0ea5d28289e1e"
+    }
+  }
+}

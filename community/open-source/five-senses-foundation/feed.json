@@ -1,0 +1,20 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Five Senses community | NDvisible Compounds",
+  "home_page_url": "https://ndvisible-five-senses.vercel.app/",
+  "feed_url": "https://ndvisible-five-senses.vercel.app/feed.json",
+  "items": [
+    {
+      "id": "https://ndvisible-five-senses.vercel.app/#example",
+      "url": "https://ndvisible-five-senses.vercel.app/#example",
+      "title": "Review a booking confirmation",
+      "content_text": "A saved booking turns a button green. Ask a second tester using a keyboard and screen reader to find the confirmation. Compare what each person could verify, then try an explicit confirmation message."
+    },
+    {
+      "id": "https://ndvisible-five-senses.vercel.app/#join",
+      "url": "https://ndvisible-five-senses.vercel.app/#join",
+      "title": "Five Senses community · Share an observation and a design change",
+      "content_text": "Describe how a product feels to use, then check what actually happened."
+    }
+  ]
+}

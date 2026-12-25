@@ -1,0 +1,79 @@
+{
+  "name": "Simplex-Public-Community-Source",
+  "status": "private release review; not published",
+  "source": {
+    "origin": "canonical public community source at pinned commit",
+    "original_file_sha256": {
+      "index.html": "7573568cd8829a7a854ca5231a9c6fedd08ab1dbf6bc5ef1f607a8ebd3af1db0",
+      "widget.html": "5a21f914dd1f4a6f112c8ff47d2b8e95227da2bdf1e86f1bb6748088313b9390",
+      "feed.json": "6d1911d86f96d35dd91e42214fbfb995dfe087c3ecb4a58776552bbfd9ef4ba7",
+      "feed.xml": "e129114322ec0f3ec9630e78187c38e500b77d217ff2a53560e54a98780a5ca4",
+      "robots.txt": "acc1d02860e2ff023d1936a3a74a1d865f3dbea54cfa6389fe1e6af410ea2657",
+      "site.css": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88",
+      "sitemap.xml": "e2259a80d7d886f8caf0a160b6168c48969d71f09b396266cf017007f39acccb"
+    },
+    "live_public_reference": "https://ndvisible-simplex-protocol.vercel.app/"
+  },
+  "scope": {
+    "index.html": "Apache-2.0",
+    "widget.html": "Apache-2.0",
+    "feed.json": "CC-BY-4.0",
+    "feed.xml": "CC-BY-4.0",
+    "robots.txt": "Apache-2.0",
+    "site.css": "Apache-2.0",
+    "sitemap.xml": "Apache-2.0",
+    "README.md": "CC-BY-4.0"
+  },
+  "excluded": [
+    "all brand artwork and photos",
+    "private research, proprietary editions or private history",
+    "contact email and commercial house ads",
+    "third-party assets"
+  ],
+  "files": {
+    "LICENSES/Apache-2.0.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "NOTICE.md": {
+      "bytes": 578,
+      "sha256": "eb44dcda94c4037b8b9d35caa5afefc0d64f1976da956a6d6ecaa0ec0d1aed56"
+    },
+    "README.md": {
+      "bytes": 476,
+      "sha256": "e79ef736b1f84f6604ba307db2f210f5eaa2850b0243cc89e87df39dd122dd28"
+    },
+    "feed.json": {
+      "bytes": 1001,
+      "sha256": "6d1911d86f96d35dd91e42214fbfb995dfe087c3ecb4a58776552bbfd9ef4ba7"
+    },
+    "feed.xml": {
+      "bytes": 1121,
+      "sha256": "e129114322ec0f3ec9630e78187c38e500b77d217ff2a53560e54a98780a5ca4"
+    },
+    "index.html": {
+      "bytes": 6670,
+      "sha256": "089164ed249a2bb51d70afb11556baf437199ff39657c88fddf22e852700c126"
+    },
+    "robots.txt": {
+      "bytes": 90,
+      "sha256": "acc1d02860e2ff023d1936a3a74a1d865f3dbea54cfa6389fe1e6af410ea2657"
+    },
+    "site.css": {
+      "bytes": 6681,
+      "sha256": "ca7f2b8c10c4a93e8935f0ae46a426c10a4b0a69600a3ca09fea840d15a19b88"
+    },
+    "sitemap.xml": {
+      "bytes": 137,
+      "sha256": "e2259a80d7d886f8caf0a160b6168c48969d71f09b396266cf017007f39acccb"
+    },
+    "widget.html": {
+      "bytes": 1268,
+      "sha256": "410c777650d461683105da5a2b6949a015219923c38144c91dd93aeb6714e6a4"
+    }
+  }
+}

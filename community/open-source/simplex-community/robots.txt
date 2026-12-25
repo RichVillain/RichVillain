@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ndvisible-simplex-protocol.vercel.app/sitemap.xml
